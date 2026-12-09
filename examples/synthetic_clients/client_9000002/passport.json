@@ -1,0 +1,17 @@
+{
+    "first_name": "Alex",
+    "middle_name": "",
+    "last_name": "Muster",
+    "gender": "M",
+    "country": "Switzerland",
+    "country_code": "CHE",
+    "nationality": "Swiss",
+    "birth_date": "1990-02-14",
+    "passport_number": "XA1234567",
+    "passport_mrz": [
+        "P<CHEMUSTER<<ALEX<<<<<<<<<<<<<<<<<<<<<<<<<<<<",
+        "XA1234567CHE900214<<<<<<<<<<<<<<<<<<<<<<<<<<<"
+    ],
+    "passport_issue_date": "2020-06-01",
+    "passport_expiry_date": "2030-05-31"
+}

@@ -1,0 +1,443 @@
+{
+ "clients_with_any_flag": {
+  "Reject|True": 2815,
+  "Accept|False": 2909,
+  "Reject|False": 181,
+  "Accept|True": 96
+ },
+ "clients_with_contradiction_or_invalid": {
+  "Reject|True": 2626,
+  "Accept|False": 2909,
+  "Reject|False": 370,
+  "Accept|True": 96
+ },
+ "families": [
+  {
+   "family": "internal.passport_expired",
+   "outcome": "invalid",
+   "Accept": 96,
+   "Reject": 118
+  },
+  {
+   "family": "plausibility.age_at_event",
+   "outcome": "invalid",
+   "Accept": 0,
+   "Reject": 829
+  },
+  {
+   "family": "identity.mrz",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 748
+  },
+  {
+   "family": "narrative.secondary.year",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 512
+  },
+  {
+   "family": "narrative.degree.year",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 471
+  },
+  {
+   "family": "internal.chronology",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 426
+  },
+  {
+   "family": "contact.phone",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 377
+  },
+  {
+   "family": "identity.name",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 354
+  },
+  {
+   "family": "complete.client_profile",
+   "outcome": "absent",
+   "Accept": 0,
+   "Reject": 337
+  },
+  {
+   "family": "lookup.country_code",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 320
+  },
+  {
+   "family": "narrative.marital_status",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 280
+  },
+  {
+   "family": "contact.phone_format",
+   "outcome": "invalid",
+   "Accept": 0,
+   "Reject": 195
+  },
+  {
+   "family": "narrative.inheritance.profession",
+   "outcome": "absent",
+   "Accept": 0,
+   "Reject": 163
+  },
+  {
+   "family": "narrative.inheritance.year",
+   "outcome": "absent",
+   "Accept": 0,
+   "Reject": 161
+  },
+  {
+   "family": "complete.account_form",
+   "outcome": "absent",
+   "Accept": 0,
+   "Reject": 158
+  },
+  {
+   "family": "contact.address",
+   "outcome": "absent",
+   "Accept": 0,
+   "Reject": 157
+  },
+  {
+   "family": "identity.passport_dates",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 155
+  },
+  {
+   "family": "narrative.degree.name",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 154
+  },
+  {
+   "family": "identity.birth_date",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 152
+  },
+  {
+   "family": "narrative.inheritance.relationship",
+   "outcome": "absent",
+   "Accept": 0,
+   "Reject": 150
+  },
+  {
+   "family": "narrative.job.start",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 138
+  },
+  {
+   "family": "identity.nationality",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 129
+  },
+  {
+   "family": "narrative.job.extra",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 123
+  },
+  {
+   "family": "contact.phone",
+   "outcome": "absent",
+   "Accept": 0,
+   "Reject": 105
+  },
+  {
+   "family": "narrative.first_name",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 105
+  },
+  {
+   "family": "contact.email",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 103
+  },
+  {
+   "family": "contact.email_format",
+   "outcome": "invalid",
+   "Accept": 0,
+   "Reject": 97
+  },
+  {
+   "family": "contact.domicile",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 95
+  },
+  {
+   "family": "vocabulary.investment_horizon",
+   "outcome": "invalid",
+   "Accept": 0,
+   "Reject": 95
+  },
+  {
+   "family": "narrative.property.value",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 71
+  },
+  {
+   "family": "vocabulary.investment_risk_profile",
+   "outcome": "invalid",
+   "Accept": 0,
+   "Reject": 67
+  },
+  {
+   "family": "narrative.experience_years",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 66
+  },
+  {
+   "family": "narrative.attitude.risk",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 57
+  },
+  {
+   "family": "narrative.attitude.experience",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 51
+  },
+  {
+   "family": "narrative.job.company",
+   "outcome": "absent",
+   "Accept": 0,
+   "Reject": 50
+  },
+  {
+   "family": "narrative.job.position",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 49
+  },
+  {
+   "family": "plausibility.salary",
+   "outcome": "invalid",
+   "Accept": 0,
+   "Reject": 49
+  },
+  {
+   "family": "vocabulary.type_of_mandate",
+   "outcome": "invalid",
+   "Accept": 0,
+   "Reject": 49
+  },
+  {
+   "family": "complete.passport",
+   "outcome": "absent",
+   "Accept": 0,
+   "Reject": 47
+  },
+  {
+   "family": "identity.gender",
+   "outcome": "absent",
+   "Accept": 0,
+   "Reject": 47
+  },
+  {
+   "family": "plausibility.savings_ratio",
+   "outcome": "invalid",
+   "Accept": 0,
+   "Reject": 47
+  },
+  {
+   "family": "narrative.current_position",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 45
+  },
+  {
+   "family": "lookup.domicile_currency",
+   "outcome": "ambiguous",
+   "Accept": 0,
+   "Reject": 42
+  },
+  {
+   "family": "account.currency",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 41
+  },
+  {
+   "family": "lookup.domicile_currency",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 41
+  },
+  {
+   "family": "narrative.currency",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 41
+  },
+  {
+   "family": "vocabulary.currency",
+   "outcome": "invalid",
+   "Accept": 0,
+   "Reject": 41
+  },
+  {
+   "family": "identity.passport_number",
+   "outcome": "absent",
+   "Accept": 0,
+   "Reject": 40
+  },
+  {
+   "family": "lookup.passport_validity",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 40
+  },
+  {
+   "family": "identity.passport_number",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 38
+  },
+  {
+   "family": "narrative.degree.missing",
+   "outcome": "absent",
+   "Accept": 0,
+   "Reject": 36
+  },
+  {
+   "family": "narrative.country",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 31
+  },
+  {
+   "family": "narrative.age",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 28
+  },
+  {
+   "family": "narrative.degree.extra",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 26
+  },
+  {
+   "family": "narrative.absent.inheritance",
+   "outcome": "absent",
+   "Accept": 0,
+   "Reject": 22
+  },
+  {
+   "family": "narrative.job.prior_years",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 11
+  },
+  {
+   "family": "narrative.absent.savings",
+   "outcome": "absent",
+   "Accept": 0,
+   "Reject": 10
+  },
+  {
+   "family": "narrative.absent.secondary_school",
+   "outcome": "absent",
+   "Accept": 0,
+   "Reject": 6
+  },
+  {
+   "family": "narrative.job.duration",
+   "outcome": "contradiction",
+   "Accept": 0,
+   "Reject": 4
+  },
+  {
+   "family": "narrative.attitude.risk",
+   "outcome": "ambiguous",
+   "Accept": 0,
+   "Reject": 1
+  },
+  {
+   "family": "narrative.job.missing",
+   "outcome": "absent",
+   "Accept": 0,
+   "Reject": 1
+  }
+ ],
+ "reject_families": [
+  "account.currency|contradiction",
+  "contact.domicile|contradiction",
+  "contact.email_format|invalid",
+  "contact.email|contradiction",
+  "contact.phone_format|invalid",
+  "contact.phone|contradiction",
+  "identity.birth_date|contradiction",
+  "identity.mrz|contradiction",
+  "identity.name|contradiction",
+  "identity.nationality|contradiction",
+  "identity.passport_dates|contradiction",
+  "identity.passport_number|contradiction",
+  "internal.chronology|contradiction",
+  "lookup.country_code|contradiction",
+  "lookup.domicile_currency|contradiction",
+  "lookup.passport_validity|contradiction",
+  "narrative.age|contradiction",
+  "narrative.attitude.experience|contradiction",
+  "narrative.attitude.risk|contradiction",
+  "narrative.country|contradiction",
+  "narrative.currency|contradiction",
+  "narrative.current_position|contradiction",
+  "narrative.degree.extra|contradiction",
+  "narrative.degree.name|contradiction",
+  "narrative.degree.year|contradiction",
+  "narrative.experience_years|contradiction",
+  "narrative.first_name|contradiction",
+  "narrative.job.duration|contradiction",
+  "narrative.job.extra|contradiction",
+  "narrative.job.position|contradiction",
+  "narrative.job.prior_years|contradiction",
+  "narrative.job.start|contradiction",
+  "narrative.marital_status|contradiction",
+  "narrative.property.value|contradiction",
+  "narrative.secondary.year|contradiction",
+  "plausibility.age_at_event|invalid",
+  "plausibility.salary|invalid",
+  "plausibility.savings_ratio|invalid",
+  "vocabulary.currency|invalid",
+  "vocabulary.investment_horizon|invalid",
+  "vocabulary.investment_risk_profile|invalid",
+  "vocabulary.type_of_mandate|invalid"
+ ],
+ "review_reject_families": [
+  "complete.account_form|absent",
+  "complete.client_profile|absent",
+  "complete.passport|absent",
+  "contact.address|absent",
+  "contact.phone|absent",
+  "identity.gender|absent",
+  "identity.passport_number|absent",
+  "narrative.absent.inheritance|absent",
+  "narrative.absent.savings|absent",
+  "narrative.absent.secondary_school|absent",
+  "narrative.degree.missing|absent",
+  "narrative.inheritance.profession|absent",
+  "narrative.inheritance.relationship|absent",
+  "narrative.inheritance.year|absent",
+  "narrative.job.company|absent"
+ ]
+}

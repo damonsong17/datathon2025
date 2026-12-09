@@ -1,0 +1,57 @@
+{
+    "name": "Alex Muster",
+    "address": {
+        "city": "Musterstadt",
+        "street name": "Beispielweg",
+        "street number": 12,
+        "postal code": "8000"
+    },
+    "country_of_domicile": "Switzerland",
+    "birth_date": "1990-02-14",
+    "nationality": "Swiss",
+    "passport_number": "XA1234567",
+    "passport_issue_date": "2020-06-01",
+    "passport_expiry_date": "2030-05-31",
+    "gender": "M",
+    "phone_number": "+41 44 000 00 00",
+    "email_address": "alex.muster@example.ch",
+    "marital_status": "single",
+    "secondary_school": {
+        "name": "Kantonsschule Beispiel",
+        "graduation_year": 2009
+    },
+    "higher_education": [
+        {
+            "university": "Universitaet Beispiel",
+            "graduation_year": 2014
+        }
+    ],
+    "employment_history": [
+        {
+            "start_year": 2015,
+            "end_year": null,
+            "company": "Beispiel Bank AG",
+            "position": "Analyst",
+            "salary": 120000
+        }
+    ],
+    "aum": {
+        "savings": 150000,
+        "inheritance": 500000,
+        "real_estate_value": 0
+    },
+    "inheritance_details": {
+        "relationship": "grandmother",
+        "inheritance year": 2018,
+        "profession": "Architect"
+    },
+    "real_estate_details": [],
+    "investment_risk_profile": "Moderate",
+    "investment_horizon": "Medium",
+    "investment_experience": "Experienced",
+    "type_of_mandate": "Advisory",
+    "preferred_markets": [
+        "Switzerland"
+    ],
+    "currency": "CHF"
+}

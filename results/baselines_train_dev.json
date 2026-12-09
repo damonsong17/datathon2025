@@ -1,0 +1,302 @@
+{
+ "environment": {
+  "python": "3.9.1",
+  "platform": "Windows-10-10.0.26100-SP0",
+  "dataset_load_seconds": 4.0868011
+ },
+ "split_counts": {
+  "train": {
+   "clients": 6001,
+   "Accept": 3005,
+   "Reject": 2996,
+   "groups": 5904
+  },
+  "dev": {
+   "clients": 2000,
+   "Accept": 1002,
+   "Reject": 998,
+   "groups": 1968
+  },
+  "test": {
+   "clients": 1999,
+   "Accept": 1001,
+   "Reject": 998,
+   "groups": 1967
+  }
+ },
+ "rows": [
+  {
+   "method": "majority",
+   "description": "Predicts the most frequent training label for every client.",
+   "split": "train",
+   "confusion": {
+    "tp": 0,
+    "fp": 0,
+    "tn": 3005,
+    "fn": 2996,
+    "n": 6001,
+    "accuracy": 0.5007498750208299,
+    "accuracy_ci95": [
+     0.48810299762816267,
+     0.5133957929829999
+    ],
+    "reject_recall": 0.0,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": NaN
+   },
+   "coverage": 0.0,
+   "status_counts": {
+    "default": 6001
+   },
+   "decided_by_counts": {
+    "majority_class": 6001
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 0.0007400999999997993,
+   "predict_seconds": 0.006146900000000066,
+   "ms_per_client": 0.0010243126145642503,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "majority__train.csv",
+    "rows": 6001,
+    "expected": 6001,
+    "valid": true,
+    "problems": []
+   }
+  },
+  {
+   "method": "majority",
+   "description": "Predicts the most frequent training label for every client.",
+   "split": "dev",
+   "confusion": {
+    "tp": 0,
+    "fp": 0,
+    "tn": 1002,
+    "fn": 998,
+    "n": 2000,
+    "accuracy": 0.501,
+    "accuracy_ci95": [
+     0.4791060774040939,
+     0.5228900885013437
+    ],
+    "reject_recall": 0.0,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": NaN
+   },
+   "coverage": 0.0,
+   "status_counts": {
+    "default": 2000
+   },
+   "decided_by_counts": {
+    "majority_class": 2000
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 0.0007400999999997993,
+   "predict_seconds": 0.0024223000000000994,
+   "ms_per_client": 0.0012111500000000497,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "majority__dev.csv",
+    "rows": 2000,
+    "expected": 2000,
+    "valid": true,
+    "problems": []
+   }
+  },
+  {
+   "method": "original",
+   "description": "Team submission stages 1-2: cross-document field equality, then MRZ check; otherwise Accept.",
+   "split": "train",
+   "confusion": {
+    "tp": 1524,
+    "fp": 0,
+    "tn": 3005,
+    "fn": 1472,
+    "n": 6001,
+    "accuracy": 0.7547075487418764,
+    "accuracy_ci95": [
+     0.7436608836296172,
+     0.7654283272952573
+    ],
+    "reject_recall": 0.5086782376502003,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": 1.0
+   },
+   "coverage": 0.2539576737210465,
+   "status_counts": {
+    "default": 4477,
+    "reject": 1524
+   },
+   "decided_by_counts": {
+    "passed_stages_1_2": 4477,
+    "stage1_cross_document_field": 1407,
+    "stage2_mrz": 117
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 1.2000000007006406e-06,
+   "predict_seconds": 0.7407681000000004,
+   "ms_per_client": 0.12344077653724385,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "original__train.csv",
+    "rows": 6001,
+    "expected": 6001,
+    "valid": true,
+    "problems": []
+   }
+  },
+  {
+   "method": "original",
+   "description": "Team submission stages 1-2: cross-document field equality, then MRZ check; otherwise Accept.",
+   "split": "dev",
+   "confusion": {
+    "tp": 516,
+    "fp": 0,
+    "tn": 1002,
+    "fn": 482,
+    "n": 2000,
+    "accuracy": 0.759,
+    "accuracy_ci95": [
+     0.73977086883889,
+     0.7772361006694211
+    ],
+    "reject_recall": 0.5170340681362725,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": 1.0
+   },
+   "coverage": 0.258,
+   "status_counts": {
+    "default": 1484,
+    "reject": 516
+   },
+   "decided_by_counts": {
+    "passed_stages_1_2": 1484,
+    "stage1_cross_document_field": 477,
+    "stage2_mrz": 39
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 1.2000000007006406e-06,
+   "predict_seconds": 0.2515817,
+   "ms_per_client": 0.12579085,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "original__dev.csv",
+    "rows": 2000,
+    "expected": 2000,
+    "valid": true,
+    "problems": []
+   }
+  },
+  {
+   "method": "reference",
+   "description": "Runnable 17-rule subset of the challenge winner's rule cascade, reference order; otherwise Accept.",
+   "split": "train",
+   "confusion": {
+    "tp": 2386,
+    "fp": 0,
+    "tn": 3005,
+    "fn": 610,
+    "n": 6001,
+    "accuracy": 0.8983502749541743,
+    "accuracy_ci95": [
+     0.8904480267246693,
+     0.9057428523828954
+    ],
+    "reject_recall": 0.7963951935914553,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": 1.0
+   },
+   "coverage": 0.39760039993334445,
+   "status_counts": {
+    "default": 3615,
+    "reject": 2386
+   },
+   "decided_by_counts": {
+    "no_rule_fired": 3615,
+    "reference.passport": 581,
+    "reference.missing_values": 381,
+    "reference.phone": 374,
+    "reference.dates": 283,
+    "reference.date_consistencies": 274,
+    "reference.name_integrity": 138,
+    "reference.verify_email": 90,
+    "reference.country": 76,
+    "reference.address": 70,
+    "reference.investment_horizon": 35,
+    "reference.investment_risk_profile": 26,
+    "reference.experience_gaps": 23,
+    "reference.type_of_mandate": 12,
+    "reference.savings": 12,
+    "reference.currencies_match": 11
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 1.000000000139778e-06,
+   "predict_seconds": 0.6762338999999997,
+   "ms_per_client": 0.11268686885519076,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "reference__train.csv",
+    "rows": 6001,
+    "expected": 6001,
+    "valid": true,
+    "problems": []
+   }
+  },
+  {
+   "method": "reference",
+   "description": "Runnable 17-rule subset of the challenge winner's rule cascade, reference order; otherwise Accept.",
+   "split": "dev",
+   "confusion": {
+    "tp": 801,
+    "fp": 0,
+    "tn": 1002,
+    "fn": 197,
+    "n": 2000,
+    "accuracy": 0.9015,
+    "accuracy_ci95": [
+     0.8876604197168964,
+     0.9138001913162573
+    ],
+    "reject_recall": 0.8026052104208417,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": 1.0
+   },
+   "coverage": 0.4005,
+   "status_counts": {
+    "default": 1199,
+    "reject": 801
+   },
+   "decided_by_counts": {
+    "no_rule_fired": 1199,
+    "reference.passport": 209,
+    "reference.missing_values": 121,
+    "reference.phone": 110,
+    "reference.date_consistencies": 91,
+    "reference.name_integrity": 71,
+    "reference.dates": 69,
+    "reference.verify_email": 31,
+    "reference.address": 27,
+    "reference.country": 26,
+    "reference.investment_risk_profile": 18,
+    "reference.investment_horizon": 11,
+    "reference.experience_gaps": 6,
+    "reference.currencies_match": 6,
+    "reference.type_of_mandate": 3,
+    "reference.savings": 2
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 1.000000000139778e-06,
+   "predict_seconds": 0.24705119999999958,
+   "ms_per_client": 0.1235255999999998,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "reference__dev.csv",
+    "rows": 2000,
+    "expected": 2000,
+    "valid": true,
+    "problems": []
+   }
+  }
+ ],
+ "comparisons": []
+}

@@ -1,0 +1,395 @@
+{
+  "clients": 10000,
+  "load_seconds": 7.09,
+  "archives": [
+    {
+      "name": "datathon_part1.zip",
+      "source": "git:HEAD:datathon_part1.zip",
+      "size_bytes": 6839088,
+      "sha256": "3660570fa900bab80e789c883ae7908e21db75f700cfd2c19c0604aec309119e",
+      "git_blob_id": "cabc161d28d06a1cea405d190100f5083d9cccfe",
+      "matches_reference": true,
+      "clients": 2500
+    },
+    {
+      "name": "datathon_part2.zip",
+      "source": "git:HEAD:datathon_part2.zip",
+      "size_bytes": 6839335,
+      "sha256": "236e631e711df1163e6f69e5493eed81963d5db95444f54f51b8f424bd8396fd",
+      "git_blob_id": "fec88cd9c71e3572cbc7054681393a20455751fb",
+      "matches_reference": true,
+      "clients": 2500
+    },
+    {
+      "name": "datathon_part3.zip",
+      "source": "git:HEAD:datathon_part3.zip",
+      "size_bytes": 6826113,
+      "sha256": "309a02a51ac71c6771135c4658228133fdba77e384243bc6573a99aa021adb58",
+      "git_blob_id": "f76776f516f1bf8f5560db8d8ad282c2cd0a18b6",
+      "matches_reference": true,
+      "clients": 2500
+    },
+    {
+      "name": "datathon_part4.zip",
+      "source": "git:HEAD:datathon_part4.zip",
+      "size_bytes": 6844336,
+      "sha256": "45e98bc65168fbf5f1fd7de4e3e1bcd2b54505c3ddcb79f3e8859cf87eefeba0",
+      "git_blob_id": "584d2b63b45a34672f456c1b73a9f97c91585a70",
+      "matches_reference": true,
+      "clients": 2500
+    }
+  ],
+  "label_counts": {
+    "Accept": 5008,
+    "Reject": 4992
+  },
+  "top_level_key_orders": {
+    "passport": 1,
+    "client_profile": 1,
+    "account_form": 1,
+    "client_description": 1
+  },
+  "schema": {
+    "passport": {
+      "birth_date": {
+        "str": 10000
+      },
+      "country": {
+        "str": 10000
+      },
+      "country_code": {
+        "str": 10000
+      },
+      "first_name": {
+        "str": 10000
+      },
+      "gender": {
+        "str": 9924,
+        "empty_str": 76
+      },
+      "last_name": {
+        "str": 10000
+      },
+      "middle_name": {
+        "str": 9004,
+        "empty_str": 996
+      },
+      "nationality": {
+        "str": 10000
+      },
+      "passport_expiry_date": {
+        "str": 10000
+      },
+      "passport_issue_date": {
+        "str": 10000
+      },
+      "passport_mrz[]": {
+        "str": 20000
+      },
+      "passport_number": {
+        "str": 10000
+      }
+    },
+    "client_profile": {
+      "address.city": {
+        "str": 9974,
+        "empty_str": 26
+      },
+      "address.postal code": {
+        "str": 9975,
+        "empty_str": 25
+      },
+      "address.street name": {
+        "str": 9972,
+        "empty_str": 28
+      },
+      "address.street number": {
+        "int": 9968,
+        "empty_str": 32
+      },
+      "aum.inheritance": {
+        "int": 10000
+      },
+      "aum.real_estate_value": {
+        "int": 10000
+      },
+      "aum.savings": {
+        "int": 10000
+      },
+      "birth_date": {
+        "str": 10000
+      },
+      "country_of_domicile": {
+        "str": 10000
+      },
+      "currency": {
+        "str": 10000
+      },
+      "email_address": {
+        "str": 10000
+      },
+      "employment_history[]": {
+        "empty_list": 844
+      },
+      "employment_history[].company": {
+        "str": 25059,
+        "empty_str": 71
+      },
+      "employment_history[].end_year": {
+        "null": 5734,
+        "int": 19396
+      },
+      "employment_history[].position": {
+        "str": 25130
+      },
+      "employment_history[].salary": {
+        "int": 25130
+      },
+      "employment_history[].start_year": {
+        "int": 25130
+      },
+      "gender": {
+        "str": 10000
+      },
+      "higher_education[]": {
+        "empty_list": 431
+      },
+      "higher_education[].graduation_year": {
+        "int": 10805
+      },
+      "higher_education[].university": {
+        "str": 10805
+      },
+      "inheritance_details.inheritance year": {
+        "int": 7639,
+        "empty_str": 115
+      },
+      "inheritance_details.profession": {
+        "str": 7656,
+        "empty_str": 98
+      },
+      "inheritance_details.relationship": {
+        "str": 7667,
+        "empty_str": 87
+      },
+      "investment_experience": {
+        "str": 10000
+      },
+      "investment_horizon": {
+        "str": 10000
+      },
+      "investment_risk_profile": {
+        "str": 9962,
+        "empty_str": 38
+      },
+      "marital_status": {
+        "str": 10000
+      },
+      "name": {
+        "str": 10000
+      },
+      "nationality": {
+        "str": 10000
+      },
+      "passport_expiry_date": {
+        "str": 10000
+      },
+      "passport_issue_date": {
+        "str": 10000
+      },
+      "passport_number": {
+        "str": 9950,
+        "empty_str": 28
+      },
+      "passport_number[]": {
+        "str": 44
+      },
+      "phone_number": {
+        "str": 9900,
+        "empty_str": 100
+      },
+      "preferred_markets[]": {
+        "str": 15539
+      },
+      "real_estate_details[]": {
+        "empty_list": 2261
+      },
+      "real_estate_details[].property location": {
+        "str": 15977
+      },
+      "real_estate_details[].property type": {
+        "str": 15977
+      },
+      "real_estate_details[].property value": {
+        "int": 15977
+      },
+      "secondary_school.graduation_year": {
+        "int": 10000
+      },
+      "secondary_school.name": {
+        "str": 10000
+      },
+      "type_of_mandate": {
+        "str": 9948,
+        "empty_str": 52
+      }
+    },
+    "account_form": {
+      "address.city": {
+        "str": 9957,
+        "empty_str": 43
+      },
+      "address.postal code": {
+        "str": 9955,
+        "empty_str": 45
+      },
+      "address.street name": {
+        "str": 9966,
+        "empty_str": 34
+      },
+      "address.street number": {
+        "int": 9963,
+        "empty_str": 37
+      },
+      "country_of_domicile": {
+        "str": 10000
+      },
+      "currency": {
+        "str": 10000
+      },
+      "email_address": {
+        "str": 10000
+      },
+      "first_name": {
+        "str": 10000
+      },
+      "last_name": {
+        "str": 10000
+      },
+      "middle_name": {
+        "str": 9007,
+        "empty_str": 993
+      },
+      "name": {
+        "str": 10000
+      },
+      "passport_number": {
+        "str": 9912,
+        "empty_str": 43
+      },
+      "passport_number[]": {
+        "str": 90
+      },
+      "phone_number": {
+        "str": 9929,
+        "empty_str": 71
+      }
+    },
+    "client_description": {
+      "Client Summary": {
+        "str": 10000
+      },
+      "Education Background": {
+        "str": 9999,
+        "empty_str": 1
+      },
+      "Family Background": {
+        "str": 10000
+      },
+      "Occupation History": {
+        "str": 10000
+      },
+      "Summary Note": {
+        "str": 10000
+      },
+      "Wealth Summary": {
+        "str": 10000
+      }
+    }
+  },
+  "shared_keys": {
+    "passport_number@passport": {
+      "distinct_values": 10000,
+      "values_shared_by_2plus_clients": 0,
+      "clients_in_shared_values": 0,
+      "max_clients_per_value": 1
+    },
+    "passport_number@profile": {
+      "distinct_values": 9972,
+      "values_shared_by_2plus_clients": 0,
+      "clients_in_shared_values": 0,
+      "max_clients_per_value": 1
+    },
+    "passport_number@account": {
+      "distinct_values": 9957,
+      "values_shared_by_2plus_clients": 0,
+      "clients_in_shared_values": 0,
+      "max_clients_per_value": 1
+    },
+    "name@profile": {
+      "distinct_values": 9890,
+      "values_shared_by_2plus_clients": 109,
+      "clients_in_shared_values": 219,
+      "max_clients_per_value": 3
+    },
+    "name_dob@profile": {
+      "distinct_values": 10000,
+      "values_shared_by_2plus_clients": 0,
+      "clients_in_shared_values": 0,
+      "max_clients_per_value": 1
+    },
+    "email@profile": {
+      "distinct_values": 9841,
+      "values_shared_by_2plus_clients": 158,
+      "clients_in_shared_values": 317,
+      "max_clients_per_value": 3
+    },
+    "phone@profile": {
+      "distinct_values": 9900,
+      "values_shared_by_2plus_clients": 0,
+      "clients_in_shared_values": 0,
+      "max_clients_per_value": 1
+    },
+    "mrz@passport": {
+      "distinct_values": 10000,
+      "values_shared_by_2plus_clients": 0,
+      "clients_in_shared_values": 0,
+      "max_clients_per_value": 1
+    },
+    "description_digest": {
+      "distinct_values": 10000,
+      "values_shared_by_2plus_clients": 0,
+      "clients_in_shared_values": 0,
+      "max_clients_per_value": 1
+    },
+    "profile_digest": {
+      "distinct_values": 10000,
+      "values_shared_by_2plus_clients": 0,
+      "clients_in_shared_values": 0,
+      "max_clients_per_value": 1
+    },
+    "full_digest": {
+      "distinct_values": 10000,
+      "values_shared_by_2plus_clients": 0,
+      "clients_in_shared_values": 0,
+      "max_clients_per_value": 1
+    }
+  },
+  "grouping_keys_tried": [
+    "passport_number@passport",
+    "name_dob@profile",
+    "email@profile",
+    "phone@profile"
+  ],
+  "group_size_counts": {
+    "1": 9683,
+    "2": 157,
+    "3": 1
+  },
+  "multi_member_group_label_mix": {
+    "(('Accept', 2),)": 45,
+    "(('Reject', 2),)": 29,
+    "(('Accept', 1), ('Reject', 1))": 83,
+    "(('Reject', 3),)": 1
+  }
+}

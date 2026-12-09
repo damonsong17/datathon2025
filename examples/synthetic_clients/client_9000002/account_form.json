@@ -1,0 +1,17 @@
+{
+    "name": "Alex Muster",
+    "first_name": "Alex",
+    "middle_name": "",
+    "last_name": "Muster",
+    "passport_number": "XA1234567",
+    "currency": "CHF",
+    "address": {
+        "city": "Musterstadt",
+        "street name": "Beispielweg",
+        "street number": 12,
+        "postal code": "8000"
+    },
+    "country_of_domicile": "Switzerland",
+    "phone_number": "+41 44 000 00 00",
+    "email_address": "alex.muster@example.ch"
+}

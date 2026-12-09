@@ -1,0 +1,61 @@
+{
+ "candidate": "candidate",
+ "description": "Evidence classifier: typed structured checks plus span-grounded narrative checks; reject on contradiction/invalid evidence from check families with training Reject share >= 0.99; review cases -> Accept.",
+ "config": {
+  "structured": true,
+  "narrative": true,
+  "reject_outcomes": [
+   "contradiction",
+   "invalid"
+  ],
+  "review_rejects": [
+   "absent"
+  ],
+  "min_precision": 0.99,
+  "min_support": 3,
+  "review_label": "Accept",
+  "learned_filter": true,
+  "prefilter_reference": false,
+  "exclude_prefixes": [],
+  "fitted": {
+   "reference_date": "2025-04-01",
+   "vocab": {},
+   "country_code": {},
+   "country_nationality": {},
+   "domicile_currency": {},
+   "passport_validity_years": {},
+   "savings_ratio_bound": null
+  },
+  "reject_families": [],
+  "review_reject_families": []
+ },
+ "frozen_at": "2026-12-09T02:02:40+00:00",
+ "git_head": "af753410c7a8bf2317d5e715014227f5533027ea",
+ "source_sha256": "99130018df079f461832df4a0b3be1b8f4fbde5e5f7b2efaee46676d381ec090",
+ "source_files": {
+  "onboarding/__init__.py": "ea381ce36694d28d3a013a6c3ad8437721602673c59d7b90eca884c50da706f9",
+  "onboarding/__main__.py": "f49d5f89e20bc806f3c6f8bb30580cf845a77ee5ab1c2c08345abc47f808ba9f",
+  "onboarding/baselines/__init__.py": "a0e7a12ad13c38ae48113d24148b03f9aac6cba9094886567cdebcc0d413b3eb",
+  "onboarding/baselines/majority.py": "7d859daeed1267c6e04eeac780431c96a89baf0474fd3e4da7e8a9421a68a800",
+  "onboarding/baselines/original.py": "2a07d28b81278c4b7abe45b7baa4eb5cc9d68869391050fc0bb907f8729cba33",
+  "onboarding/baselines/reference_rules.py": "ee63fb5a0f0e2bd291652c2f6a451f2af5d3ec0dcc80b7a35a8821aa582b2984",
+  "onboarding/benchmark.py": "c7fd9976ddeeb3577dc811a70b2c0095f5ffd3cc2ee7770c0fda7ff2cb338eac",
+  "onboarding/cli.py": "c02d137d9d3908e9519095aab6e8476f9f4909ec7760040c980b9c6eb380e9ad",
+  "onboarding/data.py": "55d9d57912256a7622ff58a465bf1a8fc90e11bc10be6122b5b500da1a1e4df0",
+  "onboarding/decision.py": "01123537d1fe2f685b1bb7285cd5b59ea3d5072875e18041b70d742bf466bbc1",
+  "onboarding/evidence/__init__.py": "b86e4ccea2aec49f74626f165e705d564299f28447e867b46a7b3a8bded55bc7",
+  "onboarding/evidence/checks.py": "3e1f35550021d96d382b9f237d28380d3821615104799da8d0414e36da4dde8c",
+  "onboarding/evidence/classifier.py": "dbd0610a61c67471103cd13934847373e4d46383b443b47efe15e4bee35b8ee8",
+  "onboarding/evidence/narrative.py": "d6e1c15e9e181d43898e5af6014b6bdb86e682f466f8191c43bad85d0282239e",
+  "onboarding/evidence/normalize.py": "499730728cdde76d0b733d6ee6871508aad96d2a326ffd61847e918de60e36c1",
+  "onboarding/explain.py": "190b8d7dfcf9ab727988b4e7090762f35a9fe9423bf68b374625a029ca529c17",
+  "onboarding/export.py": "7e2c135b89f2becff271e01cdecde4903c46bb37ca20346f6ab5ad9bd853b36b",
+  "onboarding/freeze.py": "7931becfa976162e3c285e6c0c51cf5b38d399389fa1787419f5ec106e46d228",
+  "onboarding/methods.py": "e1280bcbc8e369ac38c603f21e7aed255cc8876190c19a83b62bd660ba1519a1",
+  "onboarding/metrics.py": "e834eaf754b85bc3545626976cc80de68a17e9cd333868248f48653f5a3fb1d6",
+  "onboarding/parity.py": "51a79946cc4432793eb55e76821c203a1296bc9faf48c24442440ff5f3ed32c2",
+  "onboarding/redact.py": "dc0042ba1b65e2735287932a9ac9ce2309fdf7e8d93d63697ae5a3b2a87615be",
+  "onboarding/split.py": "927bcf1f064f7d7695859b35afed60fbb6168f7218026ddb83b72d22d7b887dc"
+ },
+ "note": "Selected on the development split (dev accuracy 97.75%, 0 false rejections; ablations in results/dev_ablations.md). Frozen before any test-split scoring."
+}

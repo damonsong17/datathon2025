@@ -1,0 +1,1016 @@
+{
+ "environment": {
+  "python": "3.9.1",
+  "platform": "Windows-10-10.0.26100-SP0",
+  "dataset_load_seconds": 4.9974898
+ },
+ "split_counts": {
+  "train": {
+   "clients": 6001,
+   "Accept": 3005,
+   "Reject": 2996,
+   "groups": 5904
+  },
+  "dev": {
+   "clients": 2000,
+   "Accept": 1002,
+   "Reject": 998,
+   "groups": 1968
+  },
+  "test": {
+   "clients": 1999,
+   "Accept": 1001,
+   "Reject": 998,
+   "groups": 1967
+  }
+ },
+ "rows": [
+  {
+   "method": "majority",
+   "description": "Predicts the most frequent training label for every client.",
+   "split": "train",
+   "confusion": {
+    "tp": 0,
+    "fp": 0,
+    "tn": 3005,
+    "fn": 2996,
+    "n": 6001,
+    "accuracy": 0.5007498750208299,
+    "accuracy_ci95": [
+     0.48810299762816267,
+     0.5133957929829999
+    ],
+    "reject_recall": 0.0,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": NaN
+   },
+   "coverage": 0.0,
+   "status_counts": {
+    "default": 6001
+   },
+   "decided_by_counts": {
+    "majority_class": 6001
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 0.0008265000000005074,
+   "predict_seconds": 0.0068392999999993265,
+   "ms_per_client": 0.0011396933844358152,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "majority__train.csv",
+    "rows": 6001,
+    "expected": 6001,
+    "valid": true,
+    "problems": []
+   }
+  },
+  {
+   "method": "majority",
+   "description": "Predicts the most frequent training label for every client.",
+   "split": "dev",
+   "confusion": {
+    "tp": 0,
+    "fp": 0,
+    "tn": 1002,
+    "fn": 998,
+    "n": 2000,
+    "accuracy": 0.501,
+    "accuracy_ci95": [
+     0.4791060774040939,
+     0.5228900885013437
+    ],
+    "reject_recall": 0.0,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": NaN
+   },
+   "coverage": 0.0,
+   "status_counts": {
+    "default": 2000
+   },
+   "decided_by_counts": {
+    "majority_class": 2000
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 0.0008265000000005074,
+   "predict_seconds": 0.0033735999999997546,
+   "ms_per_client": 0.0016867999999998773,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "majority__dev.csv",
+    "rows": 2000,
+    "expected": 2000,
+    "valid": true,
+    "problems": []
+   }
+  },
+  {
+   "method": "majority",
+   "description": "Predicts the most frequent training label for every client.",
+   "split": "test",
+   "confusion": {
+    "tp": 0,
+    "fp": 0,
+    "tn": 1001,
+    "fn": 998,
+    "n": 1999,
+    "accuracy": 0.5007503751875938,
+    "accuracy_ci95": [
+     0.47885144676223346,
+     0.5226464251670636
+    ],
+    "reject_recall": 0.0,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": NaN
+   },
+   "coverage": 0.0,
+   "status_counts": {
+    "default": 1999
+   },
+   "decided_by_counts": {
+    "majority_class": 1999
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 0.0008265000000005074,
+   "predict_seconds": 0.0034060999999994124,
+   "ms_per_client": 0.0017039019509751938,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "majority__test.csv",
+    "rows": 1999,
+    "expected": 1999,
+    "valid": true,
+    "problems": []
+   }
+  },
+  {
+   "method": "original",
+   "description": "Team submission stages 1-2: cross-document field equality, then MRZ check; otherwise Accept.",
+   "split": "train",
+   "confusion": {
+    "tp": 1524,
+    "fp": 0,
+    "tn": 3005,
+    "fn": 1472,
+    "n": 6001,
+    "accuracy": 0.7547075487418764,
+    "accuracy_ci95": [
+     0.7436608836296172,
+     0.7654283272952573
+    ],
+    "reject_recall": 0.5086782376502003,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": 1.0
+   },
+   "coverage": 0.2539576737210465,
+   "status_counts": {
+    "default": 4477,
+    "reject": 1524
+   },
+   "decided_by_counts": {
+    "passed_stages_1_2": 4477,
+    "stage1_cross_document_field": 1407,
+    "stage2_mrz": 117
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 2.1000000014481657e-06,
+   "predict_seconds": 0.9274650999999992,
+   "ms_per_client": 0.15455175804032648,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "original__train.csv",
+    "rows": 6001,
+    "expected": 6001,
+    "valid": true,
+    "problems": []
+   }
+  },
+  {
+   "method": "original",
+   "description": "Team submission stages 1-2: cross-document field equality, then MRZ check; otherwise Accept.",
+   "split": "dev",
+   "confusion": {
+    "tp": 516,
+    "fp": 0,
+    "tn": 1002,
+    "fn": 482,
+    "n": 2000,
+    "accuracy": 0.759,
+    "accuracy_ci95": [
+     0.73977086883889,
+     0.7772361006694211
+    ],
+    "reject_recall": 0.5170340681362725,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": 1.0
+   },
+   "coverage": 0.258,
+   "status_counts": {
+    "default": 1484,
+    "reject": 516
+   },
+   "decided_by_counts": {
+    "passed_stages_1_2": 1484,
+    "stage1_cross_document_field": 477,
+    "stage2_mrz": 39
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 2.1000000014481657e-06,
+   "predict_seconds": 0.25847839999999955,
+   "ms_per_client": 0.12923919999999978,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "original__dev.csv",
+    "rows": 2000,
+    "expected": 2000,
+    "valid": true,
+    "problems": []
+   }
+  },
+  {
+   "method": "original",
+   "description": "Team submission stages 1-2: cross-document field equality, then MRZ check; otherwise Accept.",
+   "split": "test",
+   "confusion": {
+    "tp": 525,
+    "fp": 0,
+    "tn": 1001,
+    "fn": 473,
+    "n": 1999,
+    "accuracy": 0.7633816908454227,
+    "accuracy_ci95": [
+     0.7442565209130748,
+     0.7814965262702124
+    ],
+    "reject_recall": 0.5260521042084169,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": 1.0
+   },
+   "coverage": 0.26263131565782893,
+   "status_counts": {
+    "default": 1474,
+    "reject": 525
+   },
+   "decided_by_counts": {
+    "passed_stages_1_2": 1474,
+    "stage1_cross_document_field": 482,
+    "stage2_mrz": 43
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 2.1000000014481657e-06,
+   "predict_seconds": 0.26608579999999904,
+   "ms_per_client": 0.1331094547273632,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "original__test.csv",
+    "rows": 1999,
+    "expected": 1999,
+    "valid": true,
+    "problems": []
+   }
+  },
+  {
+   "method": "reference",
+   "description": "Runnable 17-rule subset of the challenge winner's rule cascade, reference order; otherwise Accept.",
+   "split": "train",
+   "confusion": {
+    "tp": 2386,
+    "fp": 0,
+    "tn": 3005,
+    "fn": 610,
+    "n": 6001,
+    "accuracy": 0.8983502749541743,
+    "accuracy_ci95": [
+     0.8904480267246693,
+     0.9057428523828954
+    ],
+    "reject_recall": 0.7963951935914553,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": 1.0
+   },
+   "coverage": 0.39760039993334445,
+   "status_counts": {
+    "default": 3615,
+    "reject": 2386
+   },
+   "decided_by_counts": {
+    "no_rule_fired": 3615,
+    "reference.passport": 581,
+    "reference.missing_values": 381,
+    "reference.phone": 374,
+    "reference.dates": 283,
+    "reference.date_consistencies": 274,
+    "reference.name_integrity": 138,
+    "reference.verify_email": 90,
+    "reference.country": 76,
+    "reference.address": 70,
+    "reference.investment_horizon": 35,
+    "reference.investment_risk_profile": 26,
+    "reference.experience_gaps": 23,
+    "reference.type_of_mandate": 12,
+    "reference.savings": 12,
+    "reference.currencies_match": 11
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 9.999999992515995e-07,
+   "predict_seconds": 0.7343709,
+   "ms_per_client": 0.12237475420763207,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "reference__train.csv",
+    "rows": 6001,
+    "expected": 6001,
+    "valid": true,
+    "problems": []
+   }
+  },
+  {
+   "method": "reference",
+   "description": "Runnable 17-rule subset of the challenge winner's rule cascade, reference order; otherwise Accept.",
+   "split": "dev",
+   "confusion": {
+    "tp": 801,
+    "fp": 0,
+    "tn": 1002,
+    "fn": 197,
+    "n": 2000,
+    "accuracy": 0.9015,
+    "accuracy_ci95": [
+     0.8876604197168964,
+     0.9138001913162573
+    ],
+    "reject_recall": 0.8026052104208417,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": 1.0
+   },
+   "coverage": 0.4005,
+   "status_counts": {
+    "default": 1199,
+    "reject": 801
+   },
+   "decided_by_counts": {
+    "no_rule_fired": 1199,
+    "reference.passport": 209,
+    "reference.missing_values": 121,
+    "reference.phone": 110,
+    "reference.date_consistencies": 91,
+    "reference.name_integrity": 71,
+    "reference.dates": 69,
+    "reference.verify_email": 31,
+    "reference.address": 27,
+    "reference.country": 26,
+    "reference.investment_risk_profile": 18,
+    "reference.investment_horizon": 11,
+    "reference.experience_gaps": 6,
+    "reference.currencies_match": 6,
+    "reference.type_of_mandate": 3,
+    "reference.savings": 2
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 9.999999992515995e-07,
+   "predict_seconds": 0.30883570000000127,
+   "ms_per_client": 0.15441785000000063,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "reference__dev.csv",
+    "rows": 2000,
+    "expected": 2000,
+    "valid": true,
+    "problems": []
+   }
+  },
+  {
+   "method": "reference",
+   "description": "Runnable 17-rule subset of the challenge winner's rule cascade, reference order; otherwise Accept.",
+   "split": "test",
+   "confusion": {
+    "tp": 818,
+    "fp": 0,
+    "tn": 1001,
+    "fn": 180,
+    "n": 1999,
+    "accuracy": 0.9099549774887443,
+    "accuracy_ci95": [
+     0.8966078846527294,
+     0.9217294793865938
+    ],
+    "reject_recall": 0.8196392785571143,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": 1.0
+   },
+   "coverage": 0.4092046023011506,
+   "status_counts": {
+    "default": 1181,
+    "reject": 818
+   },
+   "decided_by_counts": {
+    "no_rule_fired": 1181,
+    "reference.passport": 207,
+    "reference.phone": 135,
+    "reference.missing_values": 107,
+    "reference.date_consistencies": 88,
+    "reference.dates": 83,
+    "reference.name_integrity": 75,
+    "reference.verify_email": 26,
+    "reference.address": 26,
+    "reference.investment_horizon": 20,
+    "reference.investment_risk_profile": 15,
+    "reference.country": 14,
+    "reference.experience_gaps": 9,
+    "reference.currencies_match": 5,
+    "reference.savings": 5,
+    "reference.type_of_mandate": 3
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 9.999999992515995e-07,
+   "predict_seconds": 0.25286350000000013,
+   "ms_per_client": 0.12649499749874943,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "reference__test.csv",
+    "rows": 1999,
+    "expected": 1999,
+    "valid": true,
+    "problems": []
+   }
+  },
+  {
+   "method": "candidate",
+   "description": "Evidence classifier: typed structured checks plus span-grounded narrative checks; reject on contradiction/invalid evidence from check families with training Reject share >= 0.99; review cases -> Accept.",
+   "split": "train",
+   "confusion": {
+    "tp": 2812,
+    "fp": 0,
+    "tn": 3005,
+    "fn": 184,
+    "n": 6001,
+    "accuracy": 0.9693384435927346,
+    "accuracy_ci95": [
+     0.9646674119836629,
+     0.9734089783139552
+    ],
+    "reject_recall": 0.9385847797062751,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": 1.0
+   },
+   "coverage": 0.983502749541743,
+   "status_counts": {
+    "accept": 3090,
+    "reject": 2812,
+    "review": 99
+   },
+   "decided_by_counts": {
+    "all_checks_consistent": 3090,
+    "identity.mrz.country_code": 319,
+    "narrative.secondary.year": 261,
+    "contact.phone": 255,
+    "internal.chronology.degree_after_school": 232,
+    "narrative.marital_status": 151,
+    "identity.mrz.last_name": 144,
+    "identity.name": 127,
+    "identity.passport_dates": 118,
+    "identity.mrz.birth_yymmdd": 112,
+    "review:internal.passport_expired": 99,
+    "identity.mrz.first_name": 96,
+    "identity.nationality": 90,
+    "contact.email": 76,
+    "contact.domicile": 66,
+    "narrative.degree.name": 51,
+    "identity.birth_date": 44,
+    "identity.passport_number": 38,
+    "narrative.degree.year": 36,
+    "identity.mrz.middle_name": 35,
+    "identity.mrz.passport_number": 35,
+    "vocabulary.investment_horizon": 33,
+    "narrative.job.start": 29,
+    "narrative.experience_years": 29,
+    "narrative.job.extra": 28,
+    "narrative.current_position": 27,
+    "complete.account_form.address": 26,
+    "complete.client_profile.inheritance_details": 26,
+    "narrative.inheritance.relationship": 25,
+    "vocabulary.investment_risk_profile": 23,
+    "lookup.domicile_currency": 23,
+    "complete.client_profile.address": 22,
+    "narrative.attitude.risk": 21,
+    "plausibility.salary": 19,
+    "complete.client_profile.phone_number": 19,
+    "narrative.property.value": 17,
+    "internal.chronology.job_after_birth": 16,
+    "vocabulary.type_of_mandate": 16,
+    "narrative.attitude.experience": 15,
+    "lookup.passport_validity": 15,
+    "complete.account_form.phone_number": 11,
+    "complete.client_profile.passport_number": 11,
+    "narrative.absent.inheritance": 10,
+    "complete.client_profile.type_of_mandate": 10,
+    "complete.passport.gender": 9,
+    "complete.client_profile.investment_risk_profile": 9,
+    "narrative.degree.extra": 9,
+    "narrative.job.position": 8,
+    "narrative.inheritance.profession": 8,
+    "narrative.absent.secondary_school": 3,
+    "contact.phone_format": 2,
+    "narrative.absent.savings": 2,
+    "narrative.degree.missing": 2,
+    "complete.account_form.passport_number": 1,
+    "internal.chronology.issue_after_birth": 1,
+    "narrative.job.duration": 1
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 119.98803969999999,
+   "predict_seconds": 22.649135099999995,
+   "ms_per_client": 3.7742268121979663,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "candidate__train.csv",
+    "rows": 6001,
+    "expected": 6001,
+    "valid": true,
+    "problems": []
+   }
+  },
+  {
+   "method": "candidate",
+   "description": "Evidence classifier: typed structured checks plus span-grounded narrative checks; reject on contradiction/invalid evidence from check families with training Reject share >= 0.99; review cases -> Accept.",
+   "split": "dev",
+   "confusion": {
+    "tp": 953,
+    "fp": 0,
+    "tn": 1002,
+    "fn": 45,
+    "n": 2000,
+    "accuracy": 0.9775,
+    "accuracy_ci95": [
+     0.9700270953304039,
+     0.9831421245159996
+    ],
+    "reject_recall": 0.9549098196392786,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": 1.0
+   },
+   "coverage": 0.98,
+   "status_counts": {
+    "accept": 1007,
+    "reject": 953,
+    "review": 40
+   },
+   "decided_by_counts": {
+    "all_checks_consistent": 1007,
+    "identity.mrz.country_code": 114,
+    "narrative.secondary.year": 86,
+    "contact.phone": 83,
+    "internal.chronology.degree_after_school": 64,
+    "identity.name": 62,
+    "identity.mrz.last_name": 53,
+    "narrative.marital_status": 53,
+    "identity.mrz.birth_yymmdd": 42,
+    "review:internal.passport_expired": 40,
+    "identity.nationality": 32,
+    "identity.passport_dates": 30,
+    "contact.email": 25,
+    "identity.mrz.first_name": 24,
+    "narrative.degree.name": 21,
+    "contact.domicile": 19,
+    "vocabulary.investment_risk_profile": 16,
+    "identity.passport_number": 16,
+    "identity.birth_date": 15,
+    "complete.client_profile.address": 14,
+    "identity.mrz.passport_number": 13,
+    "complete.account_form.address": 11,
+    "narrative.degree.year": 11,
+    "identity.mrz.middle_name": 10,
+    "narrative.current_position": 10,
+    "narrative.job.extra": 9,
+    "narrative.job.start": 9,
+    "vocabulary.investment_horizon": 9,
+    "narrative.inheritance.profession": 8,
+    "narrative.property.value": 8,
+    "lookup.domicile_currency": 8,
+    "plausibility.salary": 7,
+    "complete.client_profile.phone_number": 6,
+    "narrative.experience_years": 6,
+    "narrative.attitude.experience": 6,
+    "complete.account_form.phone_number": 5,
+    "complete.passport.gender": 4,
+    "narrative.absent.secondary_school": 4,
+    "complete.client_profile.inheritance_details": 4,
+    "vocabulary.type_of_mandate": 4,
+    "narrative.attitude.risk": 4,
+    "internal.chronology.job_after_birth": 4,
+    "lookup.passport_validity": 3,
+    "narrative.degree.extra": 3,
+    "complete.client_profile.investment_risk_profile": 3,
+    "complete.account_form.passport_number": 3,
+    "narrative.absent.savings": 2,
+    "narrative.degree.missing": 2,
+    "complete.client_profile.type_of_mandate": 2,
+    "narrative.inheritance.relationship": 2,
+    "plausibility.age_at_event": 1,
+    "complete.client_profile.passport_number": 1,
+    "contact.phone_format": 1,
+    "narrative.absent.inheritance": 1
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 119.98803969999999,
+   "predict_seconds": 41.2585996,
+   "ms_per_client": 20.6292998,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "candidate__dev.csv",
+    "rows": 2000,
+    "expected": 2000,
+    "valid": true,
+    "problems": []
+   }
+  },
+  {
+   "method": "candidate",
+   "description": "Evidence classifier: typed structured checks plus span-grounded narrative checks; reject on contradiction/invalid evidence from check families with training Reject share >= 0.99; review cases -> Accept.",
+   "split": "test",
+   "confusion": {
+    "tp": 954,
+    "fp": 0,
+    "tn": 1001,
+    "fn": 44,
+    "n": 1999,
+    "accuracy": 0.9779889944972486,
+    "accuracy_ci95": [
+     0.9705815655995708,
+     0.9835628533626911
+    ],
+    "reject_recall": 0.9559118236472945,
+    "accept_false_rejection_rate": 0.0,
+    "reject_precision": 1.0
+   },
+   "coverage": 0.9874937468734367,
+   "status_counts": {
+    "accept": 1020,
+    "reject": 954,
+    "review": 25
+   },
+   "decided_by_counts": {
+    "all_checks_consistent": 1020,
+    "identity.mrz.country_code": 103,
+    "contact.phone": 90,
+    "narrative.secondary.year": 82,
+    "internal.chronology.degree_after_school": 66,
+    "identity.name": 62,
+    "identity.mrz.last_name": 61,
+    "narrative.marital_status": 61,
+    "identity.mrz.birth_yymmdd": 49,
+    "identity.passport_dates": 39,
+    "identity.mrz.first_name": 38,
+    "review:internal.passport_expired": 25,
+    "identity.nationality": 25,
+    "contact.email": 19,
+    "vocabulary.investment_horizon": 19,
+    "narrative.degree.name": 19,
+    "identity.birth_date": 17,
+    "contact.domicile": 14,
+    "identity.mrz.passport_number": 13,
+    "vocabulary.investment_risk_profile": 13,
+    "identity.passport_number": 13,
+    "lookup.domicile_currency": 12,
+    "narrative.job.start": 12,
+    "narrative.degree.year": 10,
+    "narrative.attitude.risk": 10,
+    "complete.account_form.address": 10,
+    "narrative.experience_years": 9,
+    "narrative.job.extra": 9,
+    "complete.client_profile.inheritance_details": 8,
+    "plausibility.salary": 8,
+    "complete.client_profile.phone_number": 7,
+    "identity.mrz.middle_name": 6,
+    "complete.passport.gender": 5,
+    "lookup.passport_validity": 4,
+    "narrative.degree.extra": 4,
+    "internal.chronology.job_after_birth": 4,
+    "narrative.property.value": 4,
+    "narrative.inheritance.relationship": 4,
+    "narrative.inheritance.profession": 4,
+    "vocabulary.type_of_mandate": 3,
+    "complete.client_profile.address": 3,
+    "narrative.current_position": 2,
+    "complete.account_form.phone_number": 2,
+    "narrative.attitude.experience": 2,
+    "narrative.job.position": 2,
+    "narrative.absent.inheritance": 2,
+    "complete.client_profile.type_of_mandate": 1,
+    "contact.phone_format": 1,
+    "complete.client_profile.passport_number": 1,
+    "narrative.absent.secondary_school": 1,
+    "complete.client_profile.investment_risk_profile": 1
+   },
+   "evidence_errors": 0,
+   "fit_seconds": 119.98803969999999,
+   "predict_seconds": 46.005683000000005,
+   "ms_per_client": 23.01434867433717,
+   "paid_inference_cost": 0.0,
+   "export": {
+    "path": "candidate__test.csv",
+    "rows": 1999,
+    "expected": 1999,
+    "valid": true,
+    "problems": []
+   }
+  }
+ ],
+ "method_configs": {
+  "majority": {},
+  "original": {},
+  "reference": {},
+  "candidate": {
+   "structured": true,
+   "narrative": true,
+   "reject_outcomes": [
+    "contradiction",
+    "invalid"
+   ],
+   "review_rejects": [
+    "absent"
+   ],
+   "min_precision": 0.99,
+   "min_support": 3,
+   "review_label": "Accept",
+   "learned_filter": true,
+   "prefilter_reference": false,
+   "exclude_prefixes": [],
+   "fitted": {
+    "reference_date": "2025-04-01",
+    "vocab": {
+     "passport.gender": [
+      "F",
+      "M"
+     ],
+     "client_profile.gender": [
+      "F",
+      "M"
+     ],
+     "client_profile.marital_status": [
+      "divorced",
+      "married",
+      "single",
+      "widowed"
+     ],
+     "client_profile.investment_risk_profile": [
+      "Considerable",
+      "High",
+      "Low",
+      "Moderate"
+     ],
+     "client_profile.investment_horizon": [
+      "Long-Term",
+      "Medium",
+      "Short"
+     ],
+     "client_profile.investment_experience": [
+      "Experienced",
+      "Expert",
+      "Inexperienced"
+     ],
+     "client_profile.type_of_mandate": [
+      "Advisory",
+      "Discretionary"
+     ],
+     "client_profile.currency": [
+      "CHF",
+      "DKK",
+      "EUR"
+     ],
+     "account_form.currency": [
+      "CHF",
+      "DKK",
+      "EUR"
+     ],
+     "client_profile.inheritance_details.relationship": [
+      "father",
+      "grandfather",
+      "grandmother",
+      "mother"
+     ],
+     "client_profile.real_estate_details[].property type": [
+      "condo",
+      "flat",
+      "house",
+      "townhouse",
+      "villa"
+     ]
+    },
+    "country_code": {
+     "Netherlands": "NLD",
+     "Italy": "ITA",
+     "France": "FRA",
+     "Spain": "ESP",
+     "Denmark": "DNK",
+     "Belgium": "BEL",
+     "Austria": "AUT",
+     "Finland": "FIN",
+     "Switzerland": "CHE",
+     "Germany": "DEU"
+    },
+    "country_nationality": {
+     "Netherlands": "Dutch",
+     "Italy": "Italian",
+     "France": "French",
+     "Spain": "Spanish",
+     "Denmark": "Danish",
+     "Belgium": "Belgian",
+     "Austria": "Austrian",
+     "Finland": "Finnish",
+     "Switzerland": "Swiss",
+     "Germany": "German"
+    },
+    "domicile_currency": {
+     "Netherlands": "EUR",
+     "Italy": "EUR",
+     "France": "EUR",
+     "Spain": "EUR",
+     "Denmark": "DKK",
+     "Belgium": "EUR",
+     "Austria": "EUR",
+     "Finland": "EUR",
+     "Germany": "EUR",
+     "Switzerland": "CHF"
+    },
+    "passport_validity_years": {
+     "Austria": [
+      10
+     ],
+     "Belgium": [
+      7
+     ],
+     "Denmark": [
+      10
+     ],
+     "Finland": [
+      10
+     ],
+     "France": [
+      10
+     ],
+     "Germany": [
+      10
+     ],
+     "Italy": [
+      10
+     ],
+     "Netherlands": [
+      10
+     ],
+     "Spain": [
+      5,
+      10
+     ],
+     "Switzerland": [
+      10
+     ]
+    },
+    "savings_ratio_bound": 0.3548
+   },
+   "reject_families": [
+    "account.currency|contradiction",
+    "contact.domicile|contradiction",
+    "contact.email_format|invalid",
+    "contact.email|contradiction",
+    "contact.phone_format|invalid",
+    "contact.phone|contradiction",
+    "identity.birth_date|contradiction",
+    "identity.mrz|contradiction",
+    "identity.name|contradiction",
+    "identity.nationality|contradiction",
+    "identity.passport_dates|contradiction",
+    "identity.passport_number|contradiction",
+    "internal.chronology|contradiction",
+    "lookup.country_code|contradiction",
+    "lookup.domicile_currency|contradiction",
+    "lookup.passport_validity|contradiction",
+    "narrative.age|contradiction",
+    "narrative.attitude.experience|contradiction",
+    "narrative.attitude.risk|contradiction",
+    "narrative.country|contradiction",
+    "narrative.currency|contradiction",
+    "narrative.current_position|contradiction",
+    "narrative.degree.extra|contradiction",
+    "narrative.degree.name|contradiction",
+    "narrative.degree.year|contradiction",
+    "narrative.experience_years|contradiction",
+    "narrative.first_name|contradiction",
+    "narrative.job.duration|contradiction",
+    "narrative.job.extra|contradiction",
+    "narrative.job.position|contradiction",
+    "narrative.job.prior_years|contradiction",
+    "narrative.job.start|contradiction",
+    "narrative.marital_status|contradiction",
+    "narrative.property.value|contradiction",
+    "narrative.secondary.year|contradiction",
+    "plausibility.age_at_event|invalid",
+    "plausibility.salary|invalid",
+    "plausibility.savings_ratio|invalid",
+    "vocabulary.currency|invalid",
+    "vocabulary.investment_horizon|invalid",
+    "vocabulary.investment_risk_profile|invalid",
+    "vocabulary.type_of_mandate|invalid"
+   ],
+   "review_reject_families": [
+    "complete.account_form|absent",
+    "complete.client_profile|absent",
+    "complete.passport|absent",
+    "contact.address|absent",
+    "contact.phone|absent",
+    "identity.gender|absent",
+    "identity.passport_number|absent",
+    "narrative.absent.inheritance|absent",
+    "narrative.absent.savings|absent",
+    "narrative.absent.secondary_school|absent",
+    "narrative.degree.missing|absent",
+    "narrative.inheritance.profession|absent",
+    "narrative.inheritance.relationship|absent",
+    "narrative.inheritance.year|absent",
+    "narrative.job.company|absent"
+   ]
+  }
+ },
+ "comparisons": [
+  {
+   "accuracy_change_pp": 46.85885685719047,
+   "only_reference_correct": 0,
+   "only_candidate_correct": 2812,
+   "mcnemar_exact_p": 0.0,
+   "reference": "majority",
+   "candidate": "candidate",
+   "split": "train"
+  },
+  {
+   "accuracy_change_pp": 21.463089485085817,
+   "only_reference_correct": 0,
+   "only_candidate_correct": 1288,
+   "mcnemar_exact_p": 0.0,
+   "reference": "original",
+   "candidate": "candidate",
+   "split": "train"
+  },
+  {
+   "accuracy_change_pp": 7.098816863856028,
+   "only_reference_correct": 0,
+   "only_candidate_correct": 426,
+   "mcnemar_exact_p": 1.154122327223217e-128,
+   "reference": "reference",
+   "candidate": "candidate",
+   "split": "train"
+  },
+  {
+   "accuracy_change_pp": 47.650000000000006,
+   "only_reference_correct": 0,
+   "only_candidate_correct": 953,
+   "mcnemar_exact_p": 2.626903552830961e-287,
+   "reference": "majority",
+   "candidate": "candidate",
+   "split": "dev"
+  },
+  {
+   "accuracy_change_pp": 21.85,
+   "only_reference_correct": 0,
+   "only_candidate_correct": 437,
+   "mcnemar_exact_p": 5.635362925894614e-132,
+   "reference": "original",
+   "candidate": "candidate",
+   "split": "dev"
+  },
+  {
+   "accuracy_change_pp": 7.600000000000007,
+   "only_reference_correct": 0,
+   "only_candidate_correct": 152,
+   "mcnemar_exact_p": 3.503246160812043e-46,
+   "reference": "reference",
+   "candidate": "candidate",
+   "split": "dev"
+  },
+  {
+   "accuracy_change_pp": 47.723861930965484,
+   "only_reference_correct": 0,
+   "only_candidate_correct": 954,
+   "mcnemar_exact_p": 1.3134517764154804e-287,
+   "reference": "majority",
+   "candidate": "candidate",
+   "split": "test"
+  },
+  {
+   "accuracy_change_pp": 21.46073036518259,
+   "only_reference_correct": 0,
+   "only_candidate_correct": 429,
+   "mcnemar_exact_p": 1.4426529090290212e-129,
+   "reference": "original",
+   "candidate": "candidate",
+   "split": "test"
+  },
+  {
+   "accuracy_change_pp": 6.803401700850431,
+   "only_reference_correct": 0,
+   "only_candidate_correct": 136,
+   "mcnemar_exact_p": 2.2958874039497803e-41,
+   "reference": "reference",
+   "candidate": "candidate",
+   "split": "test"
+  }
+ ]
+}

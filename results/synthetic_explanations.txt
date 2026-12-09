@@ -1,0 +1,18 @@
+﻿client_9000001: Reject (status: reject; decided by: narrative.marital_status)
+  - CONTRADICTION: narrative.marital_status  (categorical marital status)
+      client_description.Family Background > statement: 'Alex Muster is married to Robin.' -> 'married' [chars 0-32]
+      client_profile.marital_status: 'single'
+      text: Alex Muster is married to Robin.
+  - CONTRADICTION: narrative.degree.year  (integer year)
+      client_description.Education Background > year: '2012' -> 2012 [chars 133-137]
+      client_profile.higher_education[0].graduation_year: 2014
+      text: Alex earned his degree from Universitaet Beispiel in 2012.
+  - ABSENT: narrative.inheritance.profession  (description slot left blank)
+      client_description.Wealth Summary > prof: '' [chars 179-179]
+      client_profile.inheritance_details.profession: 'Architect'
+      text: He inherited 500000 CHF from his grandmother, a well-known , in 2018, allowing him to expand his investment portfolio.
+
+client_9000002: Accept (status: accept; decided by: all_checks_consistent)
+  - 59 comparisons, none contradicted, absent or ambiguous
+      distinct checks by area: {'account': 1, 'contact': 4, 'identity': 13, 'internal': 1, 'lookup': 4, 'narrative': 20}
+
